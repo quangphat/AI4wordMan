@@ -1,0 +1,27 @@
+[package]
+name = "ai4wardman-infrastructure"
+description = "AI4WardMan adapters: JSON persistence, Keychain, Telegram Bot API, updates, logging and the background runtime."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+ai4wardman-application = { workspace = true }
+ai4wardman-domain = { workspace = true }
+async-trait = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }
+keyring = { workspace = true }
+log = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tokio = { workspace = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-foundation = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

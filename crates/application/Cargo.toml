@@ -1,0 +1,13 @@
+[package]
+name = "ai4wardman-application"
+description = "AI4WardMan application layer: use-case services and the ports implemented by infrastructure."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+ai4wardman-domain = { workspace = true }
+async-trait = { workspace = true }
+log = { workspace = true }
+tokio = { workspace = true }

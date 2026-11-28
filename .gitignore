@@ -1,0 +1,23 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Packaging output
+/dist/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets / signing
+.env
+.env.*
+*.p12
+
+# Local-only docs & Claude Code config
+/docs/
+/.claude/
+/CLAUDE.md
